@@ -348,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/reddyashmitha63-stack/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/reddyashmitha63-stack/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 ## Sliding Window
 |  |
 | ------- |
