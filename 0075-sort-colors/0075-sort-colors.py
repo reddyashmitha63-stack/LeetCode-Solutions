@@ -1,8 +1,17 @@
 class Solution(object):
     def sortColors(self, nums):
-        size=len(nums)
-        for i in range(size):
-            for j in range(size-1):
-                if nums[j]>nums[j+1]:
-                    nums[j],nums[j+1]=nums[j+1],nums[j]
+        n=len(nums)
+        low=0
+        mid=0
+        high=n-1
+        while mid<=high:
+            if nums[mid]==0:
+                nums[low],nums[mid]=nums[mid],nums[low]
+                low+=1
+                mid+=1
+            elif nums[mid]==1:
+                mid+=1
+            else:
+                nums[mid],nums[high]=nums[high],nums[mid]
+                high-=1
         return nums
